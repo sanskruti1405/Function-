@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Add two numbers.</h1>
+    <h2>Output</h2>
+    <h2 id="a">****</h2>
+
+    <script>
+      add();
+
+      function add() {
+        let n1 = 10;
+        let n2 = 20;
+
+        let sum = n1 + n2;
+        console.log(sum);
+        document.getElementById("a").innerHTML = sum;
+      }
+    </script>
+  </body>
+</html>
